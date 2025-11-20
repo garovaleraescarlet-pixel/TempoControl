@@ -1,0 +1,12 @@
+bin/
+obj/
+*.db
+*.dll
+*.pdb
+*.cache
+*.json
+git rm -r --cached bin/ obj/ tempo.db
+
+git add .
+git commit -m "Limpieza de archivos y preparación para GitHuclear
+clear
